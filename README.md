@@ -1,1 +1,0 @@
-# Estetica-Frida
